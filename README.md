@@ -2,7 +2,7 @@
 
 > A beginner-friendly, free, and open-source Python book — learn by doing.
 
-[![Read Online](https://img.shields.io/badge/Read%20Online-GitHub%20Pages-blue?logo=github)](https://yourname.github.io/python-book)
+[![Read Online](https://img.shields.io/badge/Read%20Online-GitHub%20Pages-blue?logo=github)](https://tirthpatel0220.github.io/python-book)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-orange.svg)](CONTRIBUTING.md)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
@@ -27,13 +27,13 @@
 | 5 | **Projects** — CLI tools, web scraping, automation, APIs | ⏳ Planned |
 | 6 | **Next Steps** — testing, packaging, virtual environments, where to go next | ⏳ Planned |
 
-> 📖 **Read the book:** [https://yourname.github.io/python-book](https://yourname.github.io/python-book)
+> 📖 **Read the book:** [https://tirthpatel0220.github.io/python-book](https://tirthpatel0220.github.io/python-book)
 
 ## 🚀 Quick Start
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourname/python-book.git
+git clone https://github.com/Tirthpatel0220/python-book.git
 cd python-book
 
 # Create a virtual environment (recommended)
@@ -99,8 +99,8 @@ This book is licensed under the **MIT License** — free to read, share, and ada
 
 ## 🙋 Author
 
-**Your Name**  
-🔗 [LinkedIn](https://linkedin.com/in/yourname) • [GitHub](https://github.com/yourname) • [Portfolio](https://yourname.dev)
+**Tirthkumar Patel**  
+🔗 [LinkedIn](https://www.linkedin.com/in/tirth0220) • [GitHub](https://github.com/Tirthpatel0220)
 
 ---
 
