@@ -27,7 +27,7 @@
 | 5 | **Projects** — CLI tools, web scraping, automation, APIs | ⏳ Planned |
 | 6 | **Next Steps** — testing, packaging, virtual environments, where to go next | ⏳ Planned |
 
-> 📖 **Read the book:** [https://tirthpatel0220.github.io/Python-book](https://tirthpatel0220.github.io/Python-book)
+> 📖 **Read the book:** [Python_Book.pdf](https://github.com/Tirthpatel0220/Python-book/blob/main/Python_Book.pdf)
 
 ## 🚀 Quick Start
 
